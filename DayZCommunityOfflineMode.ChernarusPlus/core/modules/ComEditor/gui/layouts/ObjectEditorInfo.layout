@@ -1,0 +1,275 @@
+PanelWidgetClass object_editor_info 
+{
+	visible 0
+	color 0 0 0 1
+	position 0.045 0.45
+	size 500 400
+	halign right_ref
+	valign top_ref
+	hexactpos 0
+	vexactpos 0
+	hexactsize 1
+	vexactsize 1
+	scriptclass "ObjectInfoMenu"
+
+	style EditorPanel
+	{
+		PanelWidgetClass title_wrapper
+		{
+			visible 1
+			color 0 0 0 0.92
+			position 0 0
+			size 1 25
+			hexactpos 1
+			vexactpos 1
+			hexactsize 0
+			vexactsize 1
+
+			style rover_sim_colorable
+			{
+				TextWidgetClass title_text
+				{
+					position 0 0
+					size 1 0.6
+					halign center_ref
+					valign center_ref
+					hexactpos 0
+					vexactpos 0
+					hexactsize 0
+					vexactsize 0
+					style Normal
+					text "Object Info"
+					font "gui/fonts/Metron-Bold58"
+					"exact text" 1
+					"exact text size" 20
+					"text halign" center
+					"text valign" center
+				}
+			}
+		}
+
+		PanelWidgetClass object_editor_info_bkg
+		{
+			visible 1
+			color 0 0 0 0.5
+			position 0 23
+			size 1 1
+			hexactsize 0
+			vexactsize 0
+			vexactpos 1
+
+			style rover_sim_colorable
+			{
+				TextWidgetClass object_editor_info_select_input
+				{
+					color 1 1 1 1
+					position 0.03 0.03
+					size 0.94 0.055
+					text "No object Selected"
+				}
+
+				FrameWidgetClass objectInfo_scene
+				{
+					visible 1
+					position 0.55 0.03
+					size 0.42 0.94
+					style EditorPanel
+					{
+						TextListboxWidgetClass object_editor_info_list
+						{
+							visible 1
+							position 0.02 0.02
+							size 0.96 0.70
+							style Editor
+							lines 20
+							font "gui/fonts/Metron14"
+						}
+
+						PanelWidgetClass object_editor_bottom_buttons
+						{
+							visible 1
+							position 0.02 0.75
+							size 0.96 0.10
+							style EditorPanel
+							{
+								ButtonWidgetClass object_editor_info_save
+								{
+									position 0 0
+									size 0.33 1
+									text "Save"
+								}
+
+								ButtonWidgetClass object_editor_info_load
+								{
+									position 0.33 0
+									size 0.33 1
+									text "Load"
+								}
+
+								ButtonWidgetClass object_editor_info_clear
+								{
+									position 0.66 0
+									size 0.34 1
+									text "Clear"
+								}
+							}
+						}
+					}
+				}
+
+				FrameWidgetClass objectInfo
+				{
+					visible 1
+					position 0.03 0.10
+					size 0.48 0.87
+					style EditorPanel
+					{
+						PanelWidgetClass objectInfo_data_panel
+						{
+							color 0 0 0 1
+							position 0.02 0.02
+							size 0.96 0.48
+							style EditorPanel
+							{
+								// ---------- Position ----------
+								TextWidgetClass object_info_x 
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0
+									text "X"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_pos_x 
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+
+								TextWidgetClass object_info_y
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0.08
+									text "Y"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_pos_y
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0.08
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+
+								TextWidgetClass object_info_z
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0.16
+									text "Z"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_pos_z
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0.16
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+
+								// ---------- Orientation ----------
+
+								TextWidgetClass object_info_yaw
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0.32
+									text "Y"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_yaw_input
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0.32
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+
+								TextWidgetClass object_info_pitch
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0.40
+									text "P"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_pitch_input
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0.40
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+
+								TextWidgetClass object_info_roll
+								{
+									color 1 1 1 1
+									size 0.2 0.08
+									position 0 0.48
+									text "R"
+									"exact text" 1
+									"text halign" center
+									"text valign" center
+									font "gui/fonts/Metron14"
+								}
+								EditBoxWidgetClass object_info_roll_input
+								{
+									color 1 1 1 1
+									size 0.75 0.08
+									position 0.22 0.48
+									text "0.0"
+									style Default
+									"exact text" 1
+									font "gui/fonts/Metron14"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
